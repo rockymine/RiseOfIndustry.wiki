@@ -38,7 +38,7 @@ The model contains information about the current state of the game. This include
 - TimeStampCalculator.cs: provides the current date in the game.
 
 ### How to activate the mod?
-1. go to C:\Programs (x86)\Steam\steamapps\common\RiseOfIndustry\Mods\ (if Steam is installed elsewhere: <Steam path>\steamapps\common\RiseOfIndustry\Mods\.
+1. go to C:\Programs (x86)\Steam\steamapps\common\RiseOfIndustry\Mods\ (if Steam is installed elsewhere: [Steam path]\steamapps\common\RiseOfIndustry\Mods\.
 2. if there is no folder named "Mods", create the "Mods" folder in ...\common\RiseOfIndustry\.
 3. put the unzipped folder 'ROIData' in the mods folder (in ROIData there is a folder called 'code' which contains the .dll for the mod).
 
