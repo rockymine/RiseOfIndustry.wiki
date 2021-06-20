@@ -29,13 +29,13 @@ For the calculation of the company score, data is read monthly from the game and
 
 The model contains information about the current state of the game. This includes a timestamp, company value, demand coverage, credits, machine runtime, player balance, and average pollution. The following list gives an overview of the classes used to calculate each value:
 
-- CompanyValueCalculator.cs: returns the current company value of the player.
-- DemandSatisfactionCalculator.cs: calculates the monthly deviation of the quantity sold from the quantity demanded of all products sold by the player.
-- LoanCalculator.cs: calculates whether it is possible for the player to repay his current loans without going bankrupt.
-- MachineUptimeCalculator.cs: calculates the average machine uptime for all factories owned by the player.
-- PlayerBalanceCalculator.cs: returns the player's current balance.
-- PollutionCalculator.cs: provides various functions to evaluate the pollution of the player's regions and his actions to combat it.
-- TimeStampCalculator.cs: provides the current date in the game.
+- **CompanyValueCalculator.cs**: returns the current company value of the player.
+- **DemandSatisfactionCalculator.cs**: calculates the monthly deviation of the quantity sold from the quantity demanded of all products sold by the player.
+- **LoanCalculator.cs**: calculates whether it is possible for the player to repay his current loans without going bankrupt.
+- **MachineUptimeCalculator.cs**: calculates the average machine uptime for all factories owned by the player.
+- **PlayerBalanceCalculator.cs**: returns the player's current balance.
+- **PollutionCalculator.cs**: provides various functions to evaluate the pollution of the player's regions and his actions to combat it.
+- **TimeStampCalculator.cs**: provides the current date in the game.
 
 ### How to activate the mod?
 1. go to C:\Programs (x86)\Steam\steamapps\common\RiseOfIndustry\Mods\ (if Steam is installed elsewhere: [Steam path]\steamapps\common\RiseOfIndustry\Mods\.
