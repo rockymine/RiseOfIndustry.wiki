@@ -19,7 +19,7 @@ It was decided to let the students play at 1x speed as this gives more time for 
 ### How to activate the beta?
 1. make sure that "Rise of Industry" is part of your Steam library.
 2. right-click on the game (in the list) and select "Properties", go to "Betas" and enter the code 'hildesheimuni' to unlock the beta 'university'. Make sure that the beta 'university' is selected in the dropdown menu. Start the game.
-3. when the beta is unlocked, you will see a watermark in the bottom right corner that says "educational use only".
+3. when the beta is unlocked, you will see a watermark in the bottom right corner that says "For educational purposes only".
 
 ## The mod 'ROIData'
 
